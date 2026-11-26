@@ -774,3 +774,106 @@ footer {
     .modal-content { padding: 30px 20px; }
     .modal-header h3 { font-size: 1.35rem; }
 }
+
+/* ========================
+   GIẢI PHÁP (SOLUTIONS)
+   ======================== */
+.solutions { padding: 100px 0; }
+.solution-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+.solution-card {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(0, 0, 0, 0.04);
+}
+.solution-card h3 { font-size: 1.2rem; margin-bottom: 10px; }
+.solution-card p { font-size: 0.97rem; }
+.integration-note {
+    margin-top: 40px;
+    background: var(--surface);
+    border-left: 4px solid var(--primary);
+    border-radius: var(--radius-md);
+    padding: 24px 28px;
+    box-shadow: var(--shadow-sm);
+}
+.integration-note h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.integration-note a { color: var(--primary); font-weight: 600; text-decoration: underline; }
+
+/* ========================
+   FOOTER ĐẦY ĐỦ
+   ======================== */
+.site-footer { text-align: left; padding: 60px 0 32px; background: var(--surface); }
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr;
+    gap: 40px;
+}
+.footer-grid h4 { font-size: 1rem; margin-bottom: 14px; }
+.footer-grid p, .footer-grid li { font-size: 0.92rem; color: var(--text-body); margin-bottom: 8px; }
+.footer-grid a:hover { color: var(--primary); }
+.footer-logo { height: 34px; margin-bottom: 14px; }
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* ========================
+   TRANG PHÁP LÝ (LEGAL PAGES)
+   ======================== */
+.legal-page { padding: 120px 0 80px; }
+.legal-page .container { max-width: 900px; }
+.legal-card {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: 48px;
+    box-shadow: var(--shadow-sm);
+}
+.legal-card h1 { font-size: 2.1rem; margin-bottom: 8px; }
+.legal-meta { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 28px; }
+.legal-card h2 { font-size: 1.3rem; margin: 36px 0 12px; scroll-margin-top: 90px; }
+.legal-card h3 { font-size: 1.05rem; margin: 20px 0 8px; }
+.legal-card p { margin-bottom: 12px; }
+.legal-card ul, .legal-card ol { list-style: disc; padding-left: 22px; margin-bottom: 14px; }
+.legal-card ol { list-style: decimal; }
+.legal-card li { margin-bottom: 6px; }
+.legal-card a { color: var(--primary); text-decoration: underline; }
+.legal-card table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 0.95rem; }
+.legal-card th, .legal-card td { border: 1px solid rgba(0, 0, 0, 0.08); padding: 10px 12px; text-align: left; vertical-align: top; }
+.legal-card th { background: var(--bg); color: var(--text-heading); width: 32%; }
+.legal-toc { background: var(--bg); border-radius: var(--radius-md); padding: 18px 24px; margin-bottom: 8px; }
+.legal-toc ol { margin: 0; }
+.legal-highlight {
+    background: rgba(225, 29, 72, 0.06);
+    border-left: 4px solid var(--primary);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    margin: 16px 0;
+}
+.legal-highlight p:last-child { margin-bottom: 0; }
+
+/* Ô đồng ý trong form */
+.form-consent { display: flex; gap: 10px; align-items: flex-start; font-size: 0.88rem; margin-bottom: 20px; text-align: left; }
+.form-consent input { width: auto; margin-top: 4px; accent-color: var(--primary); flex-shrink: 0; }
+.form-consent a { color: var(--primary); text-decoration: underline; }
+
+@media (max-width: 1100px) {
+    .solution-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+    .solutions { padding: 60px 0; }
+    .solution-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+    .legal-page { padding: 90px 0 50px; }
+    .legal-card { padding: 28px 20px; }
+    .legal-card h1 { font-size: 1.6rem; }
+    .legal-card th { width: 40%; }
+}

@@ -4,14 +4,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Techon - CRM & AI Tương Lai</title>
-    <!-- Nhúng Google Fonts "Inter" mang phong cách hiện đại chuẩn quốc tế -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Techon - Nền tảng CRM &amp; AI quản lý khách hàng cho doanh nghiệp</title>
+    <meta name="description" content="Techon CRM: quản lý khách hàng, lead, hộp chat đa kênh Facebook Messenger, Instagram, TikTok, Zalo, Telegram, đơn hàng, công việc và báo cáo AI cho doanh nghiệp Việt Nam.">
+    <link rel="canonical" href="https://techon.com.vn/">
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="apple-touch-icon" href="/images/favicon.png">
+
+    <!-- Open Graph (hiển thị đẹp khi chia sẻ lên Facebook, Zalo, TikTok) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Techon">
+    <meta property="og:locale" content="vi_VN">
+    <meta property="og:url" content="https://techon.com.vn/">
+    <meta property="og:title" content="Techon - Nền tảng CRM &amp; AI quản lý khách hàng">
+    <meta property="og:description" content="Giải pháp quản lý khách hàng, tạo giá trị thực cho doanh nghiệp.">
+    <meta property="og:image" content="https://techon.com.vn/images/logo-techon-final.png">
+
+    <!-- XÁC MINH TÊN MIỀN: bỏ comment và dán mã thật lấy từ từng nền tảng -->
+    <!-- Meta Business Suite > Cài đặt doanh nghiệp > An toàn thương hiệu > Tên miền: -->
+    <!-- <meta name="facebook-domain-verification" content="MA_XAC_MINH_FACEBOOK"> -->
+    <!-- Google Search Console (cần cho xác minh ứng dụng OAuth của Google): -->
+    <!-- <meta name="google-site-verification" content="MA_XAC_MINH_GOOGLE"> -->
+    <!-- TikTok for Developers > URL properties (hoặc tải file tiktok*.txt lên thư mục gốc): -->
+    <!-- <meta name="tiktok-developers-site-verification" content="MA_XAC_MINH_TIKTOK"> -->
+
+    <!-- Thông tin doanh nghiệp cho máy tìm kiếm -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Techon",
+        "url": "https://techon.com.vn/",
+        "logo": "https://techon.com.vn/images/logo-techon-final.png",
+        "email": "techonsolutionvn@gmail.com"
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <!-- Nhúng style.css tách rời (Thêm ?v=1.1 để tránh lưu cache trên production) -->
-    <link rel="stylesheet" href="css/style.css?v=1.1">
+    <link rel="stylesheet" href="/css/style.css?v=1.2">
 </head>
 
 <body>
@@ -22,18 +55,18 @@
     <!-- HEADER NAVIGATION -->
     <nav>
         <div class="container nav-container">
-            <a href="#" class="logo">
-                <!-- Chèn logo có sẵn của dự án -->
-                <img src="images/logo-techon-final.png" alt="Techon Logo"
-                    onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+            <a href="/" class="logo">
+                <img src="/images/logo-techon-final.png" alt="Techon">
             </a>
             <div class="nav-links">
+                <a href="#solutions">Giải pháp</a>
                 <a href="#hero">Tầm nhìn</a>
                 <a href="#missions">Sứ mệnh</a>
                 <a href="#values">Giá trị cốt lõi</a>
+                <a href="/lien-he/">Liên hệ</a>
             </div>
             <div class="nav-cta">
-                <a href="https://web.techon.com.vn/" target="_blank" class="btn btn-primary">Dùng thử ngay</a>
+                <a href="https://web.techon.com.vn/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Dùng thử ngay</a>
             </div>
         </div>
     </nav>
@@ -49,7 +82,7 @@
 
                 <div class="hero-actions">
                     <button class="btn btn-primary open-modal-btn">Nhận Tư Vấn Ngay</button>
-                    <a href="https://web.techon.com.vn/" target="_blank" class="btn btn-outline">Tìm hiểu thêm</a>
+                    <a href="https://web.techon.com.vn/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Tìm hiểu thêm</a>
                 </div>
             </div>
 
@@ -90,6 +123,54 @@
                     <div class="badge-icon">⚡</div>
                     Triển khai tốc độ
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GIẢI PHÁP (SOLUTIONS) -->
+    <section id="solutions" class="solutions">
+        <div class="container">
+            <div class="section-title">
+                <h2>Techon CRM làm được gì?</h2>
+                <p>Một nền tảng duy nhất để quản lý khách hàng, bán hàng và vận hành doanh nghiệp.</p>
+            </div>
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <h3>💬 Hộp chat đa kênh</h3>
+                    <p>Gom tin nhắn Facebook Messenger, Instagram, TikTok, Zalo, Telegram về một nơi. Nhân viên trả lời khách
+                        ngay trên Techon, không bỏ sót tin.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>🎯 Khách hàng tiềm năng (Lead)</h3>
+                    <p>Tự động tạo lead từ tin nhắn và biểu mẫu Facebook Lead Ads, chia lead cho nhân viên theo quy tắc, theo
+                        dõi đến khi chốt đơn.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>👥 Quản lý khách hàng</h3>
+                    <p>Hồ sơ khách hàng 360°, lịch sử chăm sóc, đơn hàng, công nợ, phân quyền theo chi nhánh, phòng ban,
+                        nhóm.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>📦 Đơn hàng, sản phẩm &amp; kho</h3>
+                    <p>Tạo đơn nhanh, quản lý danh mục sản phẩm, tồn kho, sản xuất và thu chi trong cùng hệ thống.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>✅ Công việc &amp; quy trình</h3>
+                    <p>Giao việc, nhắc hạn, thiết kế quy trình tự động hóa để chuẩn hóa vận hành và giảm phụ thuộc vào con
+                        người.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>📊 Báo cáo &amp; AI</h3>
+                    <p>Báo cáo thời gian thực về doanh thu, hiệu quả marketing và nhân viên; AI gợi ý để ra quyết định dựa
+                        trên dữ liệu.</p>
+                </div>
+            </div>
+            <div class="integration-note">
+                <h3>Kết nối Facebook, TikTok và Google an toàn</h3>
+                <p>Techon CRM chỉ truy cập Trang Facebook, tài khoản TikTok doanh nghiệp hoặc tài khoản Google khi quản trị viên
+                    chủ động kết nối và cấp quyền. Dữ liệu chỉ dùng để hiển thị, trả lời tin nhắn và quản lý khách hàng cho
+                    chính doanh nghiệp đó, không bán và không dùng cho quảng cáo. Xem <a href="/chinh-sach-bao-mat/">Chính
+                        sách bảo mật</a> và <a href="/xoa-du-lieu/">Hướng dẫn xóa dữ liệu</a>.</p>
             </div>
         </div>
     </section>
@@ -179,39 +260,62 @@
     </section>
 
     <!-- FOOTER -->
-    <footer>
+    <footer class="site-footer">
         <div class="container">
-            <p>Trở thành đơn vị tiên phong tại Việt Nam và Đông Nam Á</p>
-            <p style="margin-top: 8px;"><strong>© 2026 Techon JSC. Nền tảng tạo giá trị thực.</strong></p>
+            <div class="footer-grid">
+                <div>
+                    <img class="footer-logo" src="/images/logo-techon-final.png" alt="Techon">
+                    <p>Giải pháp quản lý khách hàng, tạo giá trị thực cho doanh nghiệp.</p>
+                </div>
+                <div>
+                    <h4>Liên hệ</h4>
+                    <ul>
+                        <li>Email: <a href="mailto:techonsolutionvn@gmail.com">techonsolutionvn@gmail.com</a></li>
+                        <li><a href="/lien-he/">Thông tin liên hệ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Chính sách</h4>
+                    <ul>
+                        <li><a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a></li>
+                        <li><a href="/dieu-khoan-su-dung/">Điều khoản sử dụng</a></li>
+                        <li><a href="/xoa-du-lieu/">Hướng dẫn xóa dữ liệu</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 Techon. Bảo lưu mọi quyền.</div>
         </div>
     </footer>
 
     <!-- MODAL ĐĂNG KÝ -->
     <div id="contactModal" class="modal-overlay">
         <div class="modal-content">
-            <button id="closeModalBtn" class="close-btn">&times;</button>
+            <button id="closeModalBtn" class="close-btn" aria-label="Đóng">&times;</button>
             <div class="modal-header">
                 <h3>Đăng ký tư vấn giải pháp</h3>
                 <p>Chuyên viên Techon sẽ liên hệ lại với bạn sớm nhất.</p>
             </div>
-            <!-- Form gửi đến Google Sheets bằng Javascript -->
             <form id="leadForm">
                 <div class="form-group">
-                    <label>Họ và Tên *</label>
-                    <input type="text" name="Tên" required placeholder="Nhập họ tên của bạn">
+                    <label for="lf-name">Họ và Tên *</label>
+                    <input id="lf-name" type="text" name="Tên" required maxlength="100" autocomplete="name" placeholder="Nhập họ tên của bạn">
                 </div>
                 <div class="form-group">
-                    <label>Số điện thoại *</label>
-                    <input type="tel" name="SoDienThoai" required placeholder="Nhập số điện thoại">
+                    <label for="lf-phone">Số điện thoại *</label>
+                    <input id="lf-phone" type="tel" name="SoDienThoai" required pattern="[0-9+ .()-]{8,20}" autocomplete="tel" placeholder="Nhập số điện thoại">
                 </div>
                 <div class="form-group">
-                    <label>Địa chỉ Email</label>
-                    <input type="email" name="Email" placeholder="Nhập địa chỉ email của bạn">
+                    <label for="lf-email">Địa chỉ Email</label>
+                    <input id="lf-email" type="email" name="Email" maxlength="150" autocomplete="email" placeholder="Nhập địa chỉ email của bạn">
                 </div>
                 <div class="form-group">
-                    <label>Nội dung</label>
-                    <textarea name="Noidung" rows="3" placeholder="Nhập yêu cầu hoặc câu hỏi của bạn"></textarea>
+                    <label for="lf-note">Nội dung</label>
+                    <textarea id="lf-note" name="Noidung" rows="3" maxlength="2000" placeholder="Nhập yêu cầu hoặc câu hỏi của bạn"></textarea>
                 </div>
+                <label class="form-consent">
+                    <input type="checkbox" name="DongY" value="Có" required>
+                    <span>Tôi đồng ý để Techon xử lý thông tin trên nhằm liên hệ tư vấn, theo <a href="/chinh-sach-bao-mat/" target="_blank">Chính sách bảo mật</a>.</span>
+                </label>
                 <button type="submit" class="btn btn-primary form-submit-btn">
                     <span id="btnText">Gửi Yêu Cầu</span>
                     <span id="btnLoader" style="display:none;">Đang gửi...</span>
@@ -223,8 +327,7 @@
         </div>
     </div>
 
-    <!-- Thêm ?v=1.1 để tránh lỗi cache trên production -->
-    <script src="js/script.js?v=1.1"></script>
+    <script src="/js/script.js?v=1.2"></script>
 </body>
 
 </html>
